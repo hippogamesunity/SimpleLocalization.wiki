@@ -15,6 +15,10 @@ Localizing games and apps with this asset is really simple and fun. In short, ho
 - Any platform (Standalone, Android, iOS, WebGL)
 - No impact to build size and performance
 
+### Dependencies (added automatically)
+- com.unity.editorcoroutines
+- com.unity.nuget.newtonsoft-json
+
 ### Usage
 - Create a new document in `Google Sheets`
 - Create and fill localization sheets (rows are keys with data and columns are languages)
