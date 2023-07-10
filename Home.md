@@ -25,7 +25,7 @@ Localizing games and apps with this asset is really simple and fun. In short, ho
 - Press `Download Sheets`, all sheets shall be downloaded to `SimpleLocalization / Resources / Localization`
 - Add `LocalizedText` component to static `Text` components
 - Add `LocalizedDropdown` component to static `Dropdown` components
-- If you’re using TextMeshPro, create a new script `LocalizeTextTMP` based on `LocalizeText`
+- If you’re using **TextMeshPro**, create a new script `LocalizeTextTMP` based on `LocalizeText`
 - When your app starts (Start or Awake), call `LocalizationManager.Read` to read localization sheets (please refer to `Example.cs`)
 - Change the active language by setting `LocalizationManager.Language`
 - Press `Review` button to write a review and make me happy =)
