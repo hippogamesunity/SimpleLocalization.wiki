@@ -1,6 +1,6 @@
 ### Welcome to Simple Localization wiki!
 Localizing games and apps with this asset is really simple and fun. In short, how it works:
-1) We work with localization sheets on Google Sheets where columns are languages and rows are keys + localized text data. We can invide other team members like devs, translators and editors to work together.
+1) We work with localization sheets on Google Sheets where columns are languages and rows are keys + localized text data. We can invite other team members like devs, translators and editors to work together.
 2) Localization sheets can be exported to Unity in CSV format with `LocalizationSettings`.
 3) Inside Unity we use LocalizedText component for static texts and localize strings in code with `LocalizationManger`.
 
