@@ -36,7 +36,8 @@ Localizing games and apps with this asset is really simple and fun. In short, ho
 - Put sheets to `SimpleLocalization / Resources / Localization`
 
 ### How to get Table Id and Sheet Id:
-Let's say your table has the following URL https://docs.google.com/spreadsheets/d/1RvKY3VE_y5FPhEECCa5dv4F7REJ7rBtGzQg9Z_B_DE4/edit#gid=331980525
+Let's say your table has the following URL: https://docs.google.com/spreadsheets/d/1RvKY3VE_y5FPhEECCa5dv4F7REJ7rBtGzQg9Z_B_DE4/edit#gid=331980525
+
 In this case, your Table Id is `1RvKY3VE_y5FPhEECCa5dv4F7REJ7rBtGzQg9Z_B_DE4` and Sheet Id is `331980525` (the `gid` parameter).
 
 ### What about paid features?
