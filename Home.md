@@ -45,6 +45,7 @@ You can support my asset by purchasing the **paid version**. It contains `Locali
 - Edit localization texts and add new keys in Unity directly
 - Upload new data from Unity to Google Sheets
 - Auto-translate missing localization cells
+
 Please note, that `LocalizationEditor` requires **public write permissions** in Google Sheets.
 
 ### Contact me:
